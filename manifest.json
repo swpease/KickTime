@@ -1,26 +1,31 @@
 {
 
   "manifest_version": 2,
-  "name": "TwitchTime",
-  "version": "1.10",
+  "name": "KickTime",
+  "version": "1.0",
   "browser_specific_settings": {
     "gecko": {
-      "id": "twitchtime@notactuallytwitch.com",
+      "id": "kicktime@notactuallykick.com",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      },
       "strict_min_version": "55.0"
     }
   },
 
-  "description": "Keeps track of how long you have watched different Twitch channels.",
-  "homepage_url": "https://github.com/swpease/TwitchTime",
+  "description": "Keeps track of how long you have watched different Kick channels.",
+  "homepage_url": "https://github.com/swpease/KickTime",
 
   "icons": {
-    "48": "icons/twitch-time-48.png",
-    "96": "icons/twitch-time-48@2x.png"
+    "32": "icons/kick-time-32.png",
+    "64": "icons/kick-time-64.png"
   },
 
   "content_scripts": [
     {
-      "matches": ["*://*.twitch.tv/*"],
+      "matches": ["*://*.kick.com/*"],
       "js": ["content_scripts/content_script.js"],
       "css": ["content_scripts/content_script.css"]
     }
@@ -28,11 +33,11 @@
 
   "browser_action": {
     "default_icon": {
-      "16": "icons/twitch-time-16-light.png",
-      "32": "icons/twitch-time-32-light.png",
-      "64": "icons/twitch-time-64-light.png"
+      "16": "icons/kick-time-16.png",
+      "32": "icons/kick-time-32.png",
+      "64": "icons/kick-time-64.png"
       },
-    "default_title": "Twitch Time",
+    "default_title": "Kick Time",
     "default_popup": "popup/popup.html",
     "browser_style": true
   },

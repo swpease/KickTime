@@ -1,5 +1,5 @@
 #!/bin/bash
 
-[[ -f ../TwitchTime.zip ]] && mv ../TwitchTime.zip ../TwitchTime_old.zip
+[[ -f ../KickTime.zip ]] && mv ../KickTime.zip ../KickTime_old.zip
 
-zip -r ../TwitchTime.zip * -x "*.git*" "README*" "LICENSE" "*.DS_Store*" "*.paint*" "*.sh"
+zip -r ../KickTime.zip * -x "*.git*" "README*" "LICENSE" "*.DS_Store*" "*.paint*" "*.sh"

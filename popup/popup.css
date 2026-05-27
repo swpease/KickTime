@@ -1,16 +1,15 @@
 :root {
     /* fits both */
-    --twitch-pink-color-1: #772ce8;
-    --twitch-pink-color-2: #a970ff;
-    --twitch-pink-color-3: #9147ff;
+    --kick-pink-color-1: #4ade16;
+    --kick-pink-color-3: #53fc18;
     --normal-border-radius: 4px;
-    --twitch-live-red: #e91916;
+    --kick-live-red: #e91916;
 
     /* defaults */
     --primary-bg-color: #f7f7f8;
     --secondary-bg-color: #efeff1;
     --text-color: #0e0e10;
-    --btn-text-color: #efeff1;
+    --btn-text-color: #0b0b0c;
     --bg-search-color-1 : rgba(0,0,0,0.05);
     --bg-search-color-2 : rgba(0,0,0,0.1);;
     --bg-search-color-3 : rgba(0,0,0,0.15);
@@ -26,7 +25,7 @@
     --bg-search-color-2 : rgba(255,255,255,0.1);;
     --bg-search-color-3 : rgba(255,255,255,0.3);
     --search-text-color: #efeff1;
-    --btn-text-color: #efeff1;
+    --btn-text-color: #0b0b0c;
 }
 
 body {
@@ -62,11 +61,6 @@ body {
     text-align: right;
 }
 
-
-.name_plate a{
-    color: var(--twitch-pink-color-3)
-}
-
 #scroll-table {
     margin-bottom: 15px;
 }
@@ -75,7 +69,7 @@ table {
     width: 100%;
 }
 
-.twitch_button {
+.kick_button {
     max-width: 120px;
     text-align: center;
     cursor: pointer;
@@ -84,13 +78,13 @@ table {
     border-radius: var(--normal-border-radius);
     height: 2rem;
     border: none;
-    background-color: var(--twitch-pink-color-3);
+    background-color: var(--kick-pink-color-3);
     color: var(--btn-text-color);
     font-weight: 600;
 }
 
 button:hover {
-    background-color: var(--twitch-pink-color-1);
+    background-color: var(--kick-pink-color-1);
 }
 
 form.delete input[type=text] {
@@ -107,7 +101,7 @@ form.delete input[type=text] {
 
 form.delete button {
     background-color: var(--bg-search-color-2);
-    color: var(--twitch-live-red);
+    color: var(--kick-live-red);
     padding: 5px;
     border: none;
     border-top-right-radius: var(--normal-border-radius);
@@ -121,7 +115,7 @@ form.delete button:hover {
 
 #delete-all, .confirmation-btn {
     background-color: var(--bg-search-color-2);
-    color: var(--twitch-live-red);
+    color: var(--kick-live-red);
     padding: 5px;
     margin-top: 5px;
     border: none;
@@ -160,7 +154,7 @@ td:nth-child(2) {
 
 td:nth-child(1) a {
     text-decoration: none;
-    color: var(--twitch-pink-color-3);
+    /* color: var(--kick-pink-color-1); */
 }
 
 td:nth-child(1) a:hover {

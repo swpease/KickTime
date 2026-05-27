@@ -76,10 +76,10 @@ function formatTime(time) {
 }
 
 /**
- * Removes the time indicator element from the Twitch page.
+ * Removes the time indicator element from the Kick page.
  */
 function removeTimeIndicator() {
-  let timeIndicator = document.querySelector(".twitch-time-display");
+  let timeIndicator = document.querySelector(".kick-time-display");
   if (timeIndicator !== null) {
     timeIndicator.remove();
   }
@@ -87,7 +87,7 @@ function removeTimeIndicator() {
 
 /**
  * Inserts a text element next to the Follow and Subscribe buttons on a
- * Twitch channel.
+ * Kick channel.
  * @param {Object.<string, number>} storedTime - The channel name and time, in seconds.
  */
 function injectTimeIndicator(storedTime) {
@@ -99,15 +99,15 @@ function injectTimeIndicator(storedTime) {
   let div = document.createElement("div");
   const text = document.createTextNode(formattedTime);
 
-  div.className = "twitch-time-display"
+  div.className = "kick-time-display"
   div.appendChild(text);
 
-  let parent = document.querySelector("main div[data-target='channel-header-right']");  // Brittle.
+  let parent = document.querySelector("#channel-content .items-end > div:nth-child(1)");  // Brittle.
   parent.appendChild(div);
 }
 
 /**
- * Injects an Element onto the Twitch page indicating the time spent watching
+ * Injects an Element onto the Kick page indicating the time spent watching
  * the channel.
  * @param {string} channelName - The channel name.
  */
@@ -118,11 +118,11 @@ function setupForChannel(channelName) {
 }
 
 /**
- * Updates the text content of the time indicator element on the Twitch channel,
+ * Updates the text content of the time indicator element on the Kick channel,
  * IF there is a difference in the new text (i.e. on an hour / day rollover).
  */
 function lazyUpdateTimeIndicator() {
-  let timeIndicator = document.querySelector(".twitch-time-display");
+  let timeIndicator = document.querySelector(".kick-time-display");
 
   if (timeIndicator === null) {  // Happens if you go from VODs to livestream.
     setupForChannel(CURRENT_CHANNEL);
@@ -163,11 +163,11 @@ function isPlaying() {
 }
 
 /**
- * Gets the Twitch channel name if available. Raises an Error if name not found.
+ * Gets the Kick channel name if available. Raises an Error if name not found.
  * @return {string} The channel name.
  */
 function getChannelName() {
-  const channelNameElement = document.querySelector("main h1");  // Brittle.
+  const channelNameElement = document.querySelector("#channel-username");
 
   if (channelNameElement) {
     return channelNameElement.textContent.toLowerCase();  // *display* names have capitals, not account names.

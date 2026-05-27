@@ -1,9 +1,9 @@
 /**
- * Saves the preferred format for what is displayed on the Twitch webpage.
+ * Saves the preferred format for what is displayed on the Kick webpage.
  */
 function saveDisplayFormat(e) {
   browser.storage.sync.set({
-    displayFormat: document.querySelector("#tt-display").value
+    displayFormat: document.querySelector("#kt-display").value
   });
 
   e.preventDefault();
@@ -16,7 +16,7 @@ function restoreDisplayFormat() {
   let gettingFormat = browser.storage.sync.get({ displayFormat: "watched-dh" });
 
   gettingFormat.then((res) => {
-    document.querySelector("#tt-display").value = res.displayFormat;
+    document.querySelector("#kt-display").value = res.displayFormat;
   }, (error) => {
     console.log(`Error: ${error}`);
   });

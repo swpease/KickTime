@@ -44,7 +44,7 @@ function populateTable(data) {
                          "directory", "downloads", "jobs",
                          "turbo", "darkThemeMode"];
   let channels = dataList.filter(datum => !reservedWords.includes(datum.name));
-  let topChannels = channels.filter(datum => datum.time > 1800);  // TODO: options besides 30 mins?
+  let topChannels = channels.filter(datum => datum.time > 1800);  // Change this for testing.
   topChannels.sort((a, b) => b.time - a.time);
 
   let timeTable = document.getElementById("time-table");
@@ -54,7 +54,7 @@ function populateTable(data) {
       let timeCell = row.insertCell(1);
 
       let link = document.createElement("a");
-      link.href = "https://twitch.tv/" + channel.name;
+      link.href = "https://kick.com/" + channel.name;
       link.innerText = channel.name;
 
       channelCell.appendChild(link);
