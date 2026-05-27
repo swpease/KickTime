@@ -10,8 +10,7 @@
         "required": [
           "none"
         ]
-      },
-      "strict_min_version": "55.0"
+      }
     }
   },
 
